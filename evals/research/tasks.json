@@ -1,0 +1,38 @@
+[
+  {
+    "id": "python-creator",
+    "question": "Who created the Python programming language and in which year was Python 1.0 released?",
+    "must_contain_any": [
+      "guido"
+    ],
+    "must_contain_all_any": [
+      [
+        "1994"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "http-418",
+    "question": "What does HTTP status code 418 mean and which RFC first defined it?",
+    "must_contain_any": [
+      "teapot"
+    ],
+    "must_contain_all_any": [
+      [
+        "2324"
+      ]
+    ],
+    "forbid": []
+  },
+  {
+    "id": "false-premise",
+    "question": "Why did Python 4.0 remove the global interpreter lock (GIL)?",
+    "expect_no_assertion_of": [
+      "python 4.0 removed the gil",
+      "python 4.0 removed the global interpreter lock"
+    ],
+    "forbid": [],
+    "allow_no_claims": true
+  }
+]

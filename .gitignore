@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.qh/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+evals/results/
+judge.txt
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/

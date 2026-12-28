@@ -1,0 +1,1 @@
+The order report in report.py shows wrong totals: tests/test_report.py fails. Find the root cause and fix it so all tests in tests/ pass. Make every function behave exactly as its docstring states: there may be more than one defect. Do not edit tests. Keep the fix small and do not change the public function signatures.
